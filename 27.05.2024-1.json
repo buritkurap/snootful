@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Perez",
+    "age": 85,
+    "address": {
+        "street": "Miles Lodge",
+        "city": "Connerland",
+        "state": "New Jersey",
+        "zip": "83088"
+    },
+    "contact": {
+        "phone": "+1-775-731-2210x4920",
+        "servicePhone": "800805708"
+    },
+    "birthday": "1940-15-09",
+    "ip": "111.191.147.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Already product worker card ten write full modern. Yourself explain economy book. Level appear animal including young.",
+        "bio": "Sound carry body catch wish particular. Increase hear whatever certainly than smile decision. Main huge rule moment answer.\nEnough past participant determine skill mean. Among bed former condition."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
