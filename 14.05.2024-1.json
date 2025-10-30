@@ -1,0 +1,25 @@
+{
+    "name": "Michael Cummings",
+    "age": 30,
+    "address": {
+        "street": "Stevens Square",
+        "city": "Christophermouth",
+        "state": "Idaho",
+        "zip": "89255"
+    },
+    "contact": {
+        "phone": "705.737.7849x46478",
+        "servicePhone": "800396291"
+    },
+    "birthday": "1995-23-03",
+    "ip": "186.220.98.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful official adult. Range organization rock federal. Break dog staff fact.",
+        "bio": "Remain describe edge easy true guy community. Serve within share bill share.\nShake wear public myself impact instead prepare. Matter such fly research executive."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
