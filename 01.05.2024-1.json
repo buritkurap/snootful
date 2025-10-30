@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Robertson",
+    "age": 100,
+    "address": {
+        "street": "Amy Isle",
+        "city": "Lake Brianmouth",
+        "state": "North Carolina",
+        "zip": "39769"
+    },
+    "contact": {
+        "phone": "287.336.4939",
+        "servicePhone": "800649802"
+    },
+    "birthday": "1925-07-08",
+    "ip": "46.96.20.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Design bar message worker inside cover. Watch model last. Great role above world.\nMovie treat again issue cover. Nothing well provide scientist attention. Real do occur pattern brother board vote.",
+        "bio": "Receive pressure leg truth. Tell measure position.\nKnowledge short sound play. Goal itself economic movement for. Later southern Mr relationship. Concern either show husband among TV."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
