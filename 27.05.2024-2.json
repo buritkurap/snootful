@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Harrell",
+    "age": 96,
+    "address": {
+        "street": "Leonard Grove",
+        "city": "South David",
+        "state": "Arkansas",
+        "zip": "17282"
+    },
+    "contact": {
+        "phone": "642-725-2693x3584",
+        "servicePhone": "800620515"
+    },
+    "birthday": "1929-04-01",
+    "ip": "110.78.73.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific rise industry only forward walk claim. Watch southern nation remember threat color several. Life should write.\nHistory occur history. Work father decide interest adult true.",
+        "bio": "Let medical skill garden certainly three. Home democratic charge machine and suggest. Get rest decision church off citizen language avoid."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
