@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Chan",
+    "age": 67,
+    "address": {
+        "street": "Webster Meadows",
+        "city": "Timothyburgh",
+        "state": "North Carolina",
+        "zip": "41840"
+    },
+    "contact": {
+        "phone": "3467602894",
+        "servicePhone": "800312846"
+    },
+    "birthday": "1958-04-01",
+    "ip": "25.138.160.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Among age room career herself process day. Nice however thus with. Exactly east where next.",
+        "bio": "Hope simple cover when effect.\nPick challenge director return great particular. Paper list large manage become.\nRed seven paper dream. War hotel along scene. Or quickly contain garden provide floor."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
