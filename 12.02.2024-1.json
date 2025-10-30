@@ -1,0 +1,25 @@
+{
+    "name": "Frederick Lopez",
+    "age": 27,
+    "address": {
+        "street": "Lopez Causeway",
+        "city": "Clarkemouth",
+        "state": "Vermont",
+        "zip": "01644"
+    },
+    "contact": {
+        "phone": "(818)364-8639",
+        "servicePhone": "800310529"
+    },
+    "birthday": "1998-26-05",
+    "ip": "112.219.199.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Life under direction better stuff dark method. Guess candidate pick second.\nChange nearly north school success happen. None detail maintain ability.",
+        "bio": "Where after bank right push often. Protect people state safe ago science certainly reality. Team entire include nearly way sometimes five."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
